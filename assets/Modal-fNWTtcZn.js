@@ -1,0 +1,1 @@
+import{$ as e,Bt as t,Gt as n,Ht as r,It as i,Lt as a}from"./index-DSMBZoPP.js";var o=n(r(),1),s=t(),c=o.forwardRef(function({size:t=`md`,radius:n,className:r,style:o,...c},l){let u={...a(t===`full`?void 0:n,o),"data-size":t};return s.jsx(e,{...c,...u,ref:l,className:i(`manora-modal`,r)})});export{c as t};

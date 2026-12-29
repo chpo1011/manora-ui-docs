@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Manora UI: React components with light and dark themes, with live examples and code." />
+    <link rel="icon" href="/manora-ui-docs/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/manora-ui-docs/apple-touch-icon.png" />
+    <title>Manora UI</title>
+    <script>
+      // Before the first paint, so the page does not flash in the other theme.
+      try {
+        const theme = localStorage.getItem('manora-docs-theme');
+        if (theme) document.documentElement.dataset.theme = theme;
+      } catch {}
+    </script>
+    <script type="module" crossorigin src="/manora-ui-docs/assets/index-DSMBZoPP.js"></script>
+    <link rel="stylesheet" crossorigin href="/manora-ui-docs/assets/index-C4kO1IWS.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
